@@ -1,5 +1,12 @@
 # LazyBags changelog
 
+## 0.3.1
+
+A /reload is enough after updating from 0.3.0.
+
+### Fixed
+- **LootTools error on every bag change:** with both the new item glow and the New section switched off, picking up or moving items raised an error.
+
 ## 0.3.0
 
 A /reload is enough after updating from 0.2.0.
