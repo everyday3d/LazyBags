@@ -22,6 +22,9 @@ All your bags in one window, for WoW Forever.
 | `/lb sellgray on\|off\|now` | sell grey items |
 | `/lb toss` | the cheapest things you could throw away |
 | `/lb fastloot on\|off` | faster auto loot |
+| `/lb version` | which version you have |
 | `/lb options` | the settings page |
+
+A green arrow at the top of your bags tells you when there is an update. It learns this from other LazyBags users in your group or guild.
 
 Forever Lazy has these bags built in. With both installed, LazyBags stays out of the way.

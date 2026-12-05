@@ -882,6 +882,7 @@ Refresh = function(contentOnly)
     frame.money:SetPoint("BOTTOMRIGHT", -10, 7)
     local copper = GetMoney and GetMoney() or 0
     frame.money:SetText(mine and (GetCoinTextureString and GetCoinTextureString(copper, 16) or tostring(copper)) or "")
+    if addon.DecorateBagWindow and not isBank then addon.DecorateBagWindow(frame) end          -- LazyBags: the update arrow
     dirty = false
 end
 
