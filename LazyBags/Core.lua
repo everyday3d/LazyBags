@@ -55,8 +55,8 @@ function addon.GetDB() return db end
 function addon.GetRoot() if db then return LazyBagsDB end end       -- what each character carries is kept here, for the whole account
 
 local QUIET = "Forever Lazy is installed, so its own bags are in charge (/lazy bags). LazyBags is staying out of the way."
-local HELP = "/lb opens your bags. Also: /lb replace on|off, cols <n>, scale <n>, reset, has <item>, keep <item>, sellgray on|off, toss, fastloot on|off, bankslots, version, options"
-local WINDOW = { replace = true, cols = true, scale = true, reset = true, debug = true }
+local HELP = "/lb opens your bags. Also: /lb replace on|off, cols <n>, scale <n>, reset, cat, has <item>, keep <item>, sellgray on|off, toss, fastloot on|off, bankslots, version, options"
+local WINDOW = { replace = true, cols = true, scale = true, reset = true, debug = true, cat = true }
 local PASSED_ON = { has = true, inventory = true, keep = true, sellgray = true, sellgrey = true, toss = true, fastloot = true, bankslots = true, version = true, arrow = true }
 
 local function Command(msg)

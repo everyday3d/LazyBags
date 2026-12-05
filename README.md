@@ -5,6 +5,9 @@
 All your bags in one window, for WoW Forever.
 
 - One window for every bag, sorted into sections, with a search box, free slots and money
+- Sections for what is new, things to open, soul shards and more
+- Your own categories: drag items onto them
+- Click a heading to fold it away
 - Quality borders, quest item borders, item level on gear, and a glow on new items
 - Your bank beside your bags, with the bank bag slots
 - Look through your other characters' bags, bank and mail
@@ -20,6 +23,7 @@ All your bags in one window, for WoW Forever.
 | `/lb replace on\|off` | use LazyBags for the bag keys |
 | `/lb cols <n>`, `/lb scale <n>`, `/lb reset` | slots per row, size, put the window back |
 | `/lb has <item>` | which characters have it |
+| `/lb cat add <name>`, `/lb cat delete <name>` | your own categories |
 | `/lb keep <item>`, `/lb keep remove <item>` | protect an item from vendors |
 | `/lb sellgray on\|off\|now` | sell grey items |
 | `/lb toss` | the cheapest things you could throw away |
