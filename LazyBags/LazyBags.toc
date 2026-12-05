@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: LazyBags
+## Notes: All your bags in one window, with search, sections, your bank, your other characters' items, and tidy-up helpers.
+## Version: 0.1.0
+## Author: everyday3d
+## License: GPL-3.0-or-later
+## X-Curse-Project-ID: 1852495
+## IconTexture: Interface\AddOns\LazyBags\media\icon
+## SavedVariables: LazyBagsDB
+## OptionalDeps: ForeverLazy, Bagnon
+
+Core.lua
+Report.lua
+Inventory.lua
+Protect.lua
+LootTools.lua
+BagWindow.lua
+BankSlots.lua
+Options.lua
