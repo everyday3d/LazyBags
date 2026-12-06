@@ -1,5 +1,15 @@
 # LazyBags changelog
 
+## 0.3.2
+
+Fully restart the game after updating (this version adds a new file).
+
+### Fixed
+- **Right-click in the bag window:** any usable item (food, recipes, potions) can always be right-clicked to use it. The click is re-armed every time the bags are drawn and again just before each click.
+
+### Changed
+- **A new look:** the bag window, its settings panel, the bank slots panel and their buttons use the same navy and gold style as Forever Lazy.
+
 ## 0.3.1
 
 A /reload is enough after updating from 0.3.0.
