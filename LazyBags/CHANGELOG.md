@@ -1,5 +1,10 @@
 # LazyBags changelog
 
+## 0.3.4
+
+### Fixed
+- **Errors in combat:** the bag window no longer replaces the game's bag functions, it hooks them, so the game's own code is not left tainted. This stops cooldown errors that a reload used to clear. B, the bag buttons and right-click on items work as before.
+
 ## 0.3.3
 
 Fully restart the game after updating (this version adds a new file).
