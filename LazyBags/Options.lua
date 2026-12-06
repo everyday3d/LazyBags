@@ -85,6 +85,7 @@ local function Build()
     end
     Button("Open my bags", y - 12, function() addon.Command("") end)
     Button("Put the bag window back", y - 40, function() addon.Command("reset") end)
+    if addon.UpdateRow then addon.UpdateRow(panel, 16, y - 84, 440) end
 end
 
 panel:SetScript("OnShow", function() Build(); addon.OptionsRefresh() end)
