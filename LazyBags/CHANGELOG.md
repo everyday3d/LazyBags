@@ -1,5 +1,11 @@
 # LazyBags changelog
 
+## 0.3.5
+
+### Fixed
+- **Your equipped bags:** the row of bag icons along the bottom of the window now shows. Point at one to see the bag and its free slots, drop a new bag on it to swap, or drag it off to take it out.
+- **At the bank:** your bags open with the bank right beside them.
+
 ## 0.3.4
 
 ### Fixed
