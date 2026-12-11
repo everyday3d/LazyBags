@@ -1,5 +1,10 @@
 # LazyBags changelog
 
+## 0.3.6
+
+### Fixed
+- **Money:** your gold, silver and copper show with their little coin icons on every character. A character running only LazyBags showed the amount as one long number of copper.
+
 ## 0.3.5
 
 ### Fixed
