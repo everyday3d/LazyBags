@@ -11,7 +11,7 @@ All your bags in one window, for WoW Forever.
 - Look through your other characters' bags, bank and mail
 - Item tooltips that count what you have, and where
 - Protect items from being sold by mistake
-- Optional: sell grey items at vendors, faster auto loot, and "toss this" when your bags are full
+- Faster auto loot is on to start with (needs the game's Auto Loot on). Optional: sell grey items at vendors, and "toss this" when your bags are full
 
 ## Commands
 

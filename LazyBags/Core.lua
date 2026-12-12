@@ -49,6 +49,11 @@ function addon.InitDB()
         if not Loaded("Bagnon") then db.bagsReplace = true end       -- installing a bag addon is asking for the bag window
         db.bagsNewGlow = true
     end
+    -- faster auto loot is part of LazyBags: it goes on once, for everyone, and after that it is theirs to untick
+    if not db.fastLootSet then
+        db.fastLootSet = true
+        if db.fastLoot == nil then db.fastLoot = true end
+    end
     return db
 end
 function addon.GetDB() return db end

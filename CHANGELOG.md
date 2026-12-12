@@ -1,5 +1,10 @@
 # LazyBags changelog
 
+## 0.3.7
+
+### Changed
+- **Faster auto loot is on to start with.** Loot windows empty the moment they open. Untick it in the options, or type `/lb fastloot off`. It needs the game's own Auto Loot turned on.
+
 ## 0.3.6
 
 ### Fixed
